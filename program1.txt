@@ -1,0 +1,2 @@
+CPU, 100
+SYSCALL, 4

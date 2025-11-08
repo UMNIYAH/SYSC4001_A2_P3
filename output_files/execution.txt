@@ -1,0 +1,4 @@
+0, 10, FORK executed
+10, 150, EXEC program1
+160, 75, EXEC program2
+235, 20, CPU burst
